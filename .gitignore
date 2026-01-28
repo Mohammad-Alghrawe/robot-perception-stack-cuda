@@ -1,0 +1,20 @@
+# ROS2 / colcon
+build/
+install/
+log/
+
+# Editors
+.vscode/
+
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+
+# ROS bags
+*.db3
